@@ -17,6 +17,8 @@
 
 ---
 
+<p align="center"><img src="assets/braille_device.jpg" width="86%" alt="The finished device: eight Braille cells with four colored keys at each end"></p>
+
 ## TL;DR
 
 Refreshable Braille displays are too expensive for many classrooms. This device forms Braille characters with inexpensive servos, connects to a learning website, and follows the Vietnamese primary school textbook.
@@ -39,6 +41,17 @@ flowchart LR
 - **Vietnamese aware.** Vietnamese Braille writes the tone as a separate sign. The software separates tone and base letter, then orders the cells accordingly.
 - **Hands-on navigation.** Eight keys (detect, lessons, back, enter, left, right, again, input) let a child use the website without a screen.
 - **Plug and play.** The bridge finds the device's serial port automatically.
+
+### Mechanism
+
+<p align="center">
+  <img src="assets/braille_mechanism.jpg" width="48%" alt="Servo linkages driving the Braille cells, with the cover removed">
+  <img src="assets/braille_assembly.jpg" width="48%" alt="Braille cells and sliders during assembly">
+</p>
+
+Servo linkages move sliders under each cell, which raise and lower the pins. Each cell body is 25 × 25 mm with six 3.5 mm pin holes.
+
+<p align="center"><img src="assets/braille_cell_drawing.png" width="62%" alt="Technical drawing of one Braille cell, dimensions in millimeters"></p>
 
 ## Quick start
 
